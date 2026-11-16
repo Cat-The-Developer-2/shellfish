@@ -15,7 +15,10 @@
     "@clack/prompts": "^1.9.0",
     "chalk": "^6.0.1",
     "dotenv": "^18.0.10",
-    "figlet": "^1.12.0",
-    "openai": "^7.56.0"
+    "marked": "^18.2.0",
+    "marked-terminal": "^8.0.0",
+    "openai": "^7.56.0",
+    "ora": "^10.0.0",
+    "wrap-ansi": "^10.0.2"
   }
 }

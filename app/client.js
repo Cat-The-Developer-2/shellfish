@@ -10,11 +10,9 @@ if (!apiKey || !baseURL) {
   );
 }
 
-// const client = new OpenAI({
-//   apiKey,
-//   baseURL,
-// });
-
-const client = "Nice";
+const client = new OpenAI({
+  apiKey,
+  baseURL,
+});
 
 export default client;

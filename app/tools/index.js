@@ -1,5 +1,5 @@
 // read, write, bash, edit
-export const TOOLS = [
+const tools = [
   {
     type: "function",
     function: {
@@ -95,3 +95,5 @@ export const TOOLS = [
     },
   },
 ];
+
+export default tools;
