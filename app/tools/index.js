@@ -56,44 +56,44 @@ const tools = [
       },
     },
   },
-  {
-    type: "function",
-    function: {
-      name: "edit",
-      description:
-        "Make precise edits to a file using exact text replacement. Each oldText must match exactly once in the file. Multiple disjoint edits can be applied in one call.",
-      parameters: {
-        type: "object",
-        required: ["file_path", "edits"],
-        properties: {
-          file_path: {
-            type: "string",
-            description: "The path of the file to edit",
-          },
-          edits: {
-            type: "array",
-            description:
-              "List of edits to apply. Each edit targets a separate, non-overlapping part of the file.",
-            items: {
-              type: "object",
-              required: ["oldText", "newText"],
-              properties: {
-                oldText: {
-                  type: "string",
-                  description:
-                    "The exact text to find in the file, including whitespace and indentation. Must be unique in the file.",
-                },
-                newText: {
-                  type: "string",
-                  description: "The text to replace oldText with",
-                },
-              },
-            },
-          },
-        },
-      },
-    },
-  },
+  // {
+  //   type: "function",
+  //   function: {
+  //     name: "edit",
+  //     description:
+  //       "Make precise edits to a file using exact text replacement. Each oldText must match exactly once in the file. Multiple disjoint edits can be applied in one call.",
+  //     parameters: {
+  //       type: "object",
+  //       required: ["file_path", "edits"],
+  //       properties: {
+  //         file_path: {
+  //           type: "string",
+  //           description: "The path of the file to edit",
+  //         },
+  //         edits: {
+  //           type: "array",
+  //           description:
+  //             "List of edits to apply. Each edit targets a separate, non-overlapping part of the file.",
+  //           items: {
+  //             type: "object",
+  //             required: ["oldText", "newText"],
+  //             properties: {
+  //               oldText: {
+  //                 type: "string",
+  //                 description:
+  //                   "The exact text to find in the file, including whitespace and indentation. Must be unique in the file.",
+  //               },
+  //               newText: {
+  //                 type: "string",
+  //                 description: "The text to replace oldText with",
+  //               },
+  //             },
+  //           },
+  //         },
+  //       },
+  //     },
+  //   },
+  // },
 ];
 
 export default tools;
